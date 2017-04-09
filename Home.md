@@ -1,1 +1,1 @@
-Welcome to the IngWeb wiki!
+[Entrega 1](https://github.com/d22m9p92/IngWeb/wiki/Entrega-1)
