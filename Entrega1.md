@@ -13,72 +13,119 @@ Lo que nos motivo es crear un sistema que sea funcional y útil destinado princi
 ### Alternativas Offline
 ![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Alternativas%20Offline.png)
 ### Alternativas Online
-![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Alternativas%20Online.png)
+![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Alternativas%20Online%20v2.png)
 ## Identificación de usuarios
 ### Clases de usuarios: 
 
 Tendremos 3 tipos de usuarios:
 
-**Usuarios anónimos:**
+**Usuario comprador:**
 
-Son aquellos que ingresan sin necesidad de registrarse
--	Se podrán registrar para obtener mayores permisos
--	Consultar  los diferentes lotes, teniendo la posibilidad de filtrar y ordenar el contenido 
--	Acceso al buscador
--	Podrá visualizar los comentarios pero no comentar
-**Usuarios registrados:**
+Ingresa al sitio para  conocer y participar de diferentes subastas para obtener productos que necesitan al mejor costo posible.
 
-Deben identificarse a través de un usuario y contraseña. Tienen los mismos permisos de los usuarios anónimos, excepto registrarse y se le agregan las siguientes funcionalidades:
--	Dar de alta  subastas adjuntando fotos , descripciones , colocando la fecha de fin de la subasta y un valor base si es necesario
--	Eliminar o modificar sus subastas
--	Realizar apuestas sobre lotes que se estén subastando. 
--	Comentar
--	Calificar las publicaciones
--	Cambiar sus datos ingresados al momento de registrarse y su contraseña
--	Recibir notificaciones sobre cada apuesta que se realice a sus bienes 
-**Usuarios moderador:**
+**Usuario vendedor:**
 
--	Administrar las publicaciones y su contenido 
+Ingresa al sitio para publicar para la venta bienes nuevos o usados
 
-**Usuarios Administradores:**
+**Usuario de consultas:**
 
-Son los usuarios que administrar la aplicación, tienen los mismos permisos que los usuarios registrados y usuarios moderadores pero se le agregan las siguientes funcionalidades:
--	Visualizar los datos de los usuarios registrados 
--	Eliminar usuarios en caso de que sea necesario 
--	Crear nuevos administradores y usuarios 
+Ingresa al sitio para ver  si alguna de las subastas disponibles les interesa, para comparar precios con otros sitios
 
 ### Perfiles de usuarios:
 
-Para cuestiones como administrar o moderar los perfiles deberían ser:
-1)	Personas de género indistinto, con un rango etario entre 21 y 50 años. Con carácter proactivo, responsable y confiable.
-2)	Con ganas de integrar una comunidad en la que acceden diferentes usuarios y con disponibilidad para conectarse frecuentemente 
-3)	Esperan encontrar facilidades para administrar la comunidad y moderar su contenido
-Para aquellos usuarios que tienen acceso a consulta o publicación de contenido deberían tener los siguientes perfiles:
-1)	Personas de genero indistinto, mayores a 18 años 
-2)	Personas con carácter entrometido
-3)	Esperan encontrar ayudas, bienes de su interés , predisposición , compromiso
+**Usuario 1:**
+
+Nombre: Juan Perez
+
+Edad: 45 años
+
+Ocupación: Dueño de un local de compra y venta de cosas usadas
+
+Estado civil: Casado
+
+Expectativas: Participar en subastas que le permitan comprar muebles y electrodomésticos a un bajo costo 
+
+Dispositivo y conexión al sitio: PC 
+
+Experiencia en sitios similares: Gran conocimiento previo en sitios del mismo rubro
+
+Nivel de acceso al sitio: Alto
+
+**Usuario 2:**
+
+Nombre: Sofía Sanchez
+
+Edad: 24 años
+
+Ocupación: Estudiante
+
+Estado civil: Soltera
+
+Expectativas: Participar de subastas relacionadas con vestimenta y calzados, preferentemente de comercios de la zona.
+
+Dispositivo y conexión al sitio: Mediante celular con Android
+
+Experiencia en sitios similares: Gran conocimiento previo en sitios del mismo rubro
+
+Nivel de acceso al sitio: Alto
+
+**Usuario 3:**
+
+Nombre: Julia Molina
+
+Edad: 46 años
+
+Ocupación: Empleada de comercio
+
+Estado civil: Casada
+
+Metas en el sitio: Vender diferentes objetos que ya no necesita, por ejemplo notebooks, bicicletas, etc.
+
+Dispositivo y conexión al sitio: PC
+
+Experiencia en sitios similares: Ya cuenta con varias ventas realizas en sitios similares
+
+Nivel de acceso al sitio: Moderado
+
 
 ## Escenarios de uso
 
-Formas de acceder 
+**Nueva subasta:**
 
-•	Personas que sólo desean vender: Son aquellos a los que no le interesa la página web en sí, sólo les importa que sus productos sean rematados, y por ende siguen al tanto el estado de sus ofertas.
+Motivación: Un usuario desea dar de alta una subasta
 
-•	Personas que no cuentan con mucho conocimiento en páginas web: Si bien están interesadas en comprar u observar productos, no se manejan con tanta facilidad como los demás, por eso es necesario contar con una interfaz simple y sencilla.
+Pasos: 
 
-•	Usuarios claves: Son aquellos a los que le interesa comprar diferentes productos del remate, sin miedo a pagar demás por algo que quieren. Tienen un gran conocimiento   de la página web e ingresan frecuentemente para saber de novedades.
+1)	Usuario previamente logueado ingresa a la opción “Nueva Subasta”
 
+2)	Usuario completa los datos de la subasta, añadiendo descripción e imagen 
 
-Más allá del conocimiento de cada persona, todos los que ingresan a la página web tienen el mismo fin, que es conocer y observar diferentes productos para satisfacer necesidades.  
+3)	Usuario selecciona la botón “Confirmar” 
 
-Los usuarios pueden acceder a la página web de subastas de dos formas:
+**Nueva oferta sobre una subasta:**
 
-•	Deben estar registrados: esto es necesario al ofrecer o comprar productos de la subasta.
+Motivación: Un usuario desea realizar una oferta sobre alguna subasta vigente de su interés
 
-•	Pueden ingresar sin estar registrados: ya que no existe inconveniente si no se realizan compras o ventas de objetos.
+Pasos:
+
+1)	Usuario previamente logueado accede a la subasta de su interés
+
+2)	Usuario selecciona la opción “Ofertar” e ingresa el valor que desea
+
+3)	Usuario selecciona el botón “Confirmar”
+
+**Consulta de subastas:**
+
+Motivación: Un usuario desea conocer las subastas vigentes 
+
+El usuario puede filtrar por las diferentes categorías, realizar búsquedas e ingresar a las   subastas para visualizar el detalle de las mismas.
+
 
 ## Derechos de copia/Licenciamiento/Contrato Cliente-Desarrolladores:
 
-GPL/GNU
+**GPL/GNU:(Licencia Pública General) **
+
+Está orientada, principalmente, a proteger la libre distribución, modificación y uso de software. Su propósito es declarar que el software cubierto por esta licencia es software libre y protegerlo de intentos de apropiación que restrinjan esas libertades a los usuarios.
+Pretende garantizar su libertad de compartir y modificar el software "libre", esto es para asegurar que el software es libre para todos sus usuarios.
 
 
