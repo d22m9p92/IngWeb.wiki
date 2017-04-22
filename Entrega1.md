@@ -123,7 +123,7 @@ El usuario puede filtrar por las diferentes categorías, realizar búsquedas e i
 
 ## Derechos de copia/Licenciamiento/Contrato Cliente-Desarrolladores:
 
-**GPL/GNU:(Licencia Pública General) **
+**GPL/GNU:(Licencia Pública General)**
 
 Está orientada, principalmente, a proteger la libre distribución, modificación y uso de software. Su propósito es declarar que el software cubierto por esta licencia es software libre y protegerlo de intentos de apropiación que restrinjan esas libertades a los usuarios.
 Pretende garantizar su libertad de compartir y modificar el software "libre", esto es para asegurar que el software es libre para todos sus usuarios.
