@@ -1,3 +1,12 @@
 ## Modelo de datos
 
 ## Diagrama de estados de contenido
+
+![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Diagrama%20de%20%20Estados%20de%20contenido.png)
+
+Al dar de alta una subasta , la misma ingresa en estado activo.
+El usuario que publicó la subasta puede editarla , o cualquier otro usuario puede modificarla , por ejemplo cambiando  el precio de la misma realizando ofertas, la subasta sigue estando activa
+Una subasta pasa a estado finalizada cuando llega a la fecha limite colocada por el usuario que la dio de alta, en este momento el sistema actualiza la fecha vigencia hasta de la misma y pasa a estado finalizada
+El usuario que dio de alta la subasta puede cancelarla si así lo desea y en este momento pasa a estado cancelada
+
+
