@@ -1,5 +1,7 @@
 ## Modelo de datos
 
+![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Modelo%20de%20datos.png)
+
 ## Diagrama de estados de contenido
 
 ![](https://github.com/d22m9p92/IngWeb/blob/master/Imagenes/Diagrama%20de%20%20Estados%20de%20contenido.png)
